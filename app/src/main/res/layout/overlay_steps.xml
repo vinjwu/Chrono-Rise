@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@android:color/transparent"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- White Card -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/rounded_card"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content">
+
+
+        <TextView
+            android:id="@+id/tvChallengeTitle"
+            android:text=""
+        android:textColor="@android:color/black"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+        <LinearLayout
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/circle_bg"
+            android:layout_width="120dp"
+            android:layout_height="120dp">
+
+            <TextView
+                android:id="@+id/tvStepCount"
+                android:text="0"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:gravity="center_horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+            <!-- Small label under number -->
+            <TextView
+                android:id="@+id/tvStepLabel"
+                android:text="steps"
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+        <!-- Instruction -->
+        <TextView
+            android:id="@+id/tvInstruction"
+            android:text="Keep walking to disable the alarm"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Snooze Button (non-clickable overlay) -->
+        <Button
+            android:id="@+id/btnSnooze"
+            android:text="Snooze (5 min)"
+            android:enabled="false"
+            android:background="#DDDDDD"
+            android:textColor="#444444"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
+
+
+

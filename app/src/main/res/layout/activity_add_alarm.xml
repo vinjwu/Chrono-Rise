@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F2F4F7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TOP BAR -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_media_previous"
+                android:contentDescription="Back" />
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="New Alarm"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Save" />
+        </LinearLayout>
+
+        <!-- TIME PICKER CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="20dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Time"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <NumberPicker
+                    android:id="@+id/npHour"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=":"
+                    android:textSize="24sp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"/>
+
+                <NumberPicker
+                    android:id="@+id/npMinute"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ToggleButton
+                    android:id="@+id/toggleAMPM"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textOff="AM"
+                    android:textOn="PM"
+                    android:checked="false"/>
+
+            </LinearLayout>
+
+            <!-- REPEAT DAYS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Repeat"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <LinearLayout
+                android:id="@+id/rowDays"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+                <ToggleButton
+                    android:id="@+id/dayM"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:textOff="M"
+                    android:textOn="M"
+                    android:background="@drawable/circle_toggle"
+                    android:padding="0dp"
+                    android:textColor="@drawable/day_toggle_text_selector"/>
+                <ToggleButton
+                    android:id="@+id/dayT"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:textOff="T"
+                    android:textOn="T"
+                    android:background="@drawable/circle_toggle"
+                    android:padding="0dp"
+                    android:textColor="@drawable/day_toggle_text_selector"
+                    android:layout_marginStart="8dp"/>
+                <ToggleButton
+                    android:id="@+id/dayW"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:textOff="W"
+                    android:textOn="W"
+                    android:background="@drawable/circle_toggle"
+                    android:padding="0dp"
+                    android:textColor="@drawable/day_toggle_text_selector"
+                    android:layout_marginStart="8dp"/>
+                <ToggleButton
+                    android:id="@+id/dayTH"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:textOff="T"
+                    android:textOn="T"
+                    android:background="@drawable/circle_toggle"
+                    android:padding="0dp"
+                    android:textColor="@drawable/day_toggle_text_selector"
+                    android:layout_marginStart="8dp"/>
+                <ToggleButton
+                    android:id="@+id/dayF"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:textOff="F"
+                    android:textOn="F"
+                    android:background="@drawable/circle_toggle"
+                    android:padding="0dp"
+                    android:textColor="@drawable/day_toggle_text_selector"
+                    android:layout_marginStart="8dp"/>
+                <ToggleButton
+                    android:id="@+id/daySA"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:textOff="S"
+                    android:textOn="S"
+                    android:background="@drawable/circle_toggle"
+                    android:padding="0dp"
+                    android:textColor="@drawable/day_toggle_text_selector"
+                    android:layout_marginStart="8dp"/>
+                <ToggleButton
+                    android:id="@+id/daySU"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:textOff="S"
+                    android:textOn="S"
+                    android:background="@drawable/circle_toggle"
+                    android:padding="0dp"
+                    android:textColor="@drawable/day_toggle_text_selector"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <!-- LABEL -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Label"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp" />
+
+            <EditText
+                android:id="@+id/etLabel"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:drawable/edit_text"
+                android:hint="Work, Gym, etc."
+                android:padding="8dp"
+                android:layout_marginTop="6dp"/>
+
+            <!-- STEPS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Required Steps"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <NumberPicker
+                android:id="@+id/npSteps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- WAKE-UP CHALLENGE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Wake-up Challenge"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <Spinner
+                android:id="@+id/spChallenge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <!-- ALARM SOUND -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alarm Sound"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <Spinner
+                android:id="@+id/spSound"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
+
+
+
